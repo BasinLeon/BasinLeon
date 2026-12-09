@@ -1,48 +1,43 @@
-# Leon Basin
+**Leon Basin**
 
-**Founding GTM Operator. Systems Builder. Writer.**
+**Operations & Program Leader. Systems Builder. Writer.**
 
-I build the system that makes pipeline repeatable, then run it. I write about what machines cannot replace.
+I design practical workflows, run them personally, and keep records clean under volume. Focused on Bay Area healthcare operations, public-sector programs, and cross-functional systems.
 
-## Now
+### Now
+- Open to full-time **Operations, Program Management, Practice Operations, and Systems Leadership** roles (Bay Area hybrid or remote US).
+- Publishing six structured operating records at [basinleon.github.io/case-studies/](https://basinleon.github.io/case-studies/) and essays + *Sam & Ink* fiction at [basinleon.github.io/blog/](https://basinleon.github.io/blog/).
 
-- **Founding GTM at Obvio:** Public-sector market entry across California and Colorado statewide, built from zero.
-- **Open to Founding GTM, GTM Systems, and senior revenue leadership roles** (Bay Area hybrid or remote US). Inspect my [First-90-Days operating blueprint](https://basinleon.github.io/gtm-systems/#first-90-days) or [reach out directly](https://basinleon.github.io/#contact).
-- **Writing [Scrolls of Quiet Power](https://substack.com/@leonbasin)** on Substack and [The Writing Library](https://basinleon.github.io/blog/): essays, field notes, and *Sam & Ink* fiction.
+### Operating Record
 
-## Proof
+From my verified operating record:
 
-From my own operating record:
+| Role | Scope & Verified Outcomes |
+| :--- | :--- |
+| **Obvio.ai**, Founding GTM Member, Business Development (`2026`) | Built a two-state public-sector program from zero across Colorado and California: coordinated **712 city and agency relationships** with an **85% meeting hold rate**, **48 community groups**, and a **100-city records enrichment** workflow. |
+| **Fudo Security**, Senior Manager, GTM Strategy & Technical Partnerships (`2024-2026`) | Recruited and trained the first eight U.S. hires, cut onboarding from **90 days to 5**, built Americas intake and routing workflows delivering **$424K/yr** in operating savings, and supported **$2M+** partner pipeline (`160%` YoY). |
+| **Sense**, Group Manager, Global Business Development (`2021-2023`) | Led a five-person team, standardized cross-timezone handoffs and retention risk alerts (`-12%` attrition), and generated **$10M+** in qualified enterprise opportunities. |
+| **SurveyMonkey**, Enterprise Business Development, Strategic Accounts (`2019-2021`) | Coordinated **700+ strategic accounts** (`$300M+` portfolio) alongside account, product, and engineering teams to scope pilots and close **$300K+** in expansion. |
+| **Sanho Corporation / Hyper**, Customer Success Manager (`2015-2019`) | Ran customer communication, service recovery, and retail launch operations for a **$3.1M** product launch across partners including Apple and Best Buy. |
+| **Google**, Operations Analyst, Shopping Index Operations (`2014-2015`) | Maintained data quality, validation workflows, and operational reporting at scale. |
 
-| Where | What |
-|---|---|
-| SurveyMonkey, Enterprise BD (2019-21) | Managed a $300M+ enterprise portfolio. Closed $300K+ in enterprise expansion revenue. |
-| Sense, Group Manager, Global BD (2021-23) | Generated $10M+ in reported qualified pipeline from GTM systems and outbound infrastructure. |
-| Fudo Security, Senior Manager, GTM Strategy & Technical Partnerships (2024-26) | $2M+ partner pipeline (160% YoY growth), $424K/yr in Python CRM/routing ops savings, and SDR onboarding compressed from 90 days to 5. |
-| Obvio, Founding GTM (2026-) | Built the public-sector GTM motion from zero across California and Colorado: account mapping, outbound infrastructure, and public buying signal verification. |
+*Earlier experience: operations and field roles at Hewlett Packard and in enterprise technology. Education: Executive MBA (Santa Clara University), B.S. Psychology (University of Phoenix), Certificates of Achievement (De Anza College).*
 
-[GTM Systems](https://basinleon.github.io/gtm-systems/) · [Case Studies](https://basinleon.github.io/case-studies/) · [Résumé](https://basinleon.github.io/resume.html) · [Operator Q&A](https://basinleon.github.io/answers/)
+### What I Build Here
 
-## What I build here
+Inspectable workflow systems, records-hygiene tools, and deterministic client-side utilities (zero login, zero external LLM keys required):
 
-Inspectable GTM systems and browser-runnable tools. Every link opens either live code or a runnable browser demo with zero login.
+- **[Operating Proof (Case Studies)](https://basinleon.github.io/case-studies/):** Six structured field records (`Problem / Constraint / What I Changed / Receipts`) across Obvio, Fudo Security, Sense, SurveyMonkey, Sanho / Hyper, and Google.
+- **[Flow::Nexus](https://basinleon.github.io/flow-nexus/):** Interactive workflow inspector showing contact check, account history, operational judgment, and learning loop.
+- **[Basin Signal Architect](https://github.com/BasinLeon/gtm-signal-architect):** Transparent rule-based account prioritization and CSV signal review (Python/Streamlit + browser demo).
+- **[Lead Script Generator](https://github.com/BasinLeon/lead-script-generator):** Rule-based editable outreach generator in Python/Streamlit with synthetic examples.
+- **[The GTM Battle Map (SCU MBA)](https://basinleon.github.io/):** Interactive three-part SCU guest-lecture syllabus on Signal, Logic, Latency, and decision frameworks.
 
-| Project | What to inspect |
-|---|---|
-| [Website & Writing Library](https://github.com/BasinLeon/basinleon.github.io) | Founding GTM dossier, case studies, interactive tools, 107 essays, Plays, and *Sam & Ink* fiction. [Visit the site](https://basinleon.github.io/). |
-| [Flow::Nexus](https://basinleon.github.io/basin-nexus/#worked-example) | Interactive 3-scenario decision inspector (GovTech, Cybersecurity, AI) showing input, harness gate, human call, and learning loop. |
-| [Basin Signal Architect](https://github.com/BasinLeon/gtm-signal-architect) | Transparent P0-P3 account priority logic and CSV signal review. [Run the live browser scorer](https://basinleon.github.io/signal-architect/#custom-scorer). |
-| [GTM Motion Diagnostic & Revenue Simulator](https://basinleon.github.io/tools/) | Interactive 4-pillar [Motion Diagnostic](https://basinleon.github.io/diagnostic.html) and [Revenue Architecture Simulator](https://basinleon.github.io/revenue_architecture_simulator.html). |
-| [The GTM Battle Map (SCU MBA)](https://basinleon.github.io/battle-map/) | Interactive 3-part MBA guest lecture syllabus on Signal, Logic, Latency, and Dragon Questions. |
-| [Lead Script Generator](https://github.com/BasinLeon/lead-script-generator) | Rule-based email and LinkedIn drafting with synthetic examples and setup instructions. |
+My forks are learning and exploration copies; original authorship stays with their upstream projects.
 
-My forks are learning and exploration copies; original authorship stays with their upstream projects. The browser tools above run deterministically in client-side code with no external API calls.
-
-## Find me
-
-- Studio & Founding GTM Contact: [basinleon.github.io](https://basinleon.github.io/) · [Contact](https://basinleon.github.io/#contact)
-- Writing Library & *Sam & Ink*: [basinleon.github.io/blog/](https://basinleon.github.io/blog/)
-- LinkedIn: [linkedin.com/in/leonbasin](https://www.linkedin.com/in/leonbasin/)
-- Newsletter: [substack.com/@leonbasin](https://substack.com/@leonbasin)
-- X / Instagram / YouTube: [@leonbasinwriter](https://x.com/leonbasinwriter)
-- Advisory & working sessions: [basinleon.github.io/work-with-me/](https://basinleon.github.io/work-with-me/)
+### Find Me
+- **Operating Proof:** [basinleon.github.io/case-studies/](https://basinleon.github.io/case-studies/)
+- **Writing Library & *Sam & Ink*:** [basinleon.github.io/blog/](https://basinleon.github.io/blog/)
+- **LinkedIn:** [linkedin.com/in/leonbasin](https://www.linkedin.com/in/leonbasin)
+- **Substack:** [substack.com/@leonbasin](https://substack.com/@leonbasin)
+- **X / Social:** `@leonbasinwriter`
