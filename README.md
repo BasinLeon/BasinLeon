@@ -29,7 +29,7 @@ Inspectable workflow systems, records-hygiene tools, and deterministic client-si
 
 - **[Operating Proof (Case Studies)](https://basinleon.github.io/case-studies/):** Six structured field records (`Problem / Constraint / What I Changed / Receipts`) across Obvio, Fudo Security, Sense, SurveyMonkey, Sanho / Hyper, and Google.
 - **[Flow::Nexus](https://basinleon.github.io/flow-nexus/):** Interactive workflow inspector showing contact check, account history, operational judgment, and learning loop.
-- **[Basin Signal Architect](https://github.com/BasinLeon/gtm-signal-architect):** Transparent rule-based CSV triage and P0-P3 prioritization in Python/Streamlit ([run the live browser demo](https://basinleon.github.io/signal-architect/#custom-scorer)).
+- **[Flow Signal Architect](https://github.com/BasinLeon/gtm-signal-architect):** Transparent rule-based CSV triage and P0-P3 prioritization in Python/Streamlit ([run the live browser demo](https://basinleon.github.io/signal-architect/#custom-scorer)).
 - **[Lead Script Generator](https://github.com/BasinLeon/lead-script-generator):** Rule-based editable outreach generator in Python/Streamlit with synthetic examples.
 - **[The GTM Battle Map (SCU MBA)](https://basinleon.github.io/battle-map/):** Interactive three-part SCU guest-lecture syllabus on Signal, Logic, Latency, and decision frameworks.
 
